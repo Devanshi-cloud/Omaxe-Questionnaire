@@ -114,7 +114,7 @@ importers:
         specifier: 8.5.1
         version: 8.5.1(react@19.2.0)
       firebase:
-        specifier: 12.7.0
+        specifier: ^12.7.0
         version: 12.7.0
       input-otp:
         specifier: 1.4.1
