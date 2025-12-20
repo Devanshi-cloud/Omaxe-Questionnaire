@@ -10,23 +10,23 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] })
 export const metadata: Metadata = {
   title: "Omaxe AI Awareness Survey",
   description: "AI awareness questionnaire for Omaxe employees. Help us understand how AI can enhance our workplace.",
-  generator: "v0.app",
+  generator: "dashboard",
   icons: {
     icon: [
       {
-        url: "/icon-light-32x32.png",
+        url: "",
         media: "(prefers-color-scheme: light)",
       },
       {
-        url: "/icon-dark-32x32.png",
+        url: "",
         media: "(prefers-color-scheme: dark)",
       },
       {
-        url: "/icon.svg",
-        type: "image/svg+xml",
+        url: "",
+        type: "",
       },
     ],
-    apple: "/apple-icon.png",
+    apple: "",
   },
 }
 
